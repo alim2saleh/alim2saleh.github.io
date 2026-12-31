@@ -20,13 +20,13 @@ section + section { border-top: 1px solid #8886; margin-top: 3rem; padding-top: 
 <p><strong>باختصار:</strong> رسائلك وحركاتك تبقى على هاتفك. يستخدم التطبيق الإنترنت لأشياء اختيارية فقط: التعرف على صيغ الرسائل الجديدة إذا وافقت، وحماية نسختك الاحتياطية بحساب إذا أنشأته، وحفظها مشفرة في Google Drive الخاص بك، ومشاركة ما تختاره مع أهلك أو أصدقائك.</p>
 <h2>1. ما الذي يقرؤه التطبيق</h2>
 <ul>
-<li>رسائل SMS، إذا منحت الإذن فقط: يفحص التطبيق الرسائل على هاتفك ليجد رسائل البنوك، ويأخذ منها المبلغ والتاريخ والمكان وآخر أرقام الحساب أو البطاقة والرصيد. يحتفظ التطبيق بنص رسائل البنك الذي تتابعه داخل التطبيق لتراجعها. لا يحتفظ برسائل الأشخاص ولا برموز التحقق ولا بالإعلانات.</li>
+<li>رسائل SMS، إذا منحت الإذن فقط: يفحص التطبيق الرسائل على هاتفك ليجد رسائل البنوك، ويأخذ منها المبلغ والتاريخ والمكان وآخر أرقام الحساب أو البطاقة والرصيد. يحتفظ التطبيق بنص رسائل البنوك داخل التطبيق لتراجعها. لا يحتفظ برسائل الأشخاص ولا برموز التحقق ولا بالإعلانات.</li>
 <li>إشعارات تطبيقات البنوك، اختياري ومتوقف حتى توافق: يقرأ التطبيق على هاتفك إشعارات تطبيقات البنوك التي تختارها أنت فقط، ويأخذ منها البيانات نفسها. يمنح أندرويد هذا الإذن لكل الإشعارات، لكن التطبيق يتجاهل أي تطبيق لم تختره ولا يقرأ نصه. لا يُرسل شيء من الإشعارات خارج هاتفك، حتى لو وافقت على تعلم الرسائل الجديدة.</li>
-<li>ما تكتبه بنفسك: الحساب والحركات والتصنيفات والملاحظات.</li>
+<li>ما تكتبه بنفسك: الحركات والتصنيفات والملاحظات.</li>
 <li>المساعدة بالذكاء الاصطناعي على الهاتف، اختيارية، وتعمل على الهواتف التي تدعمها ويمكنك إيقافها من الإعدادات: يقرأ Gemini Nano من جوجل الرسالة غير المفهومة على هاتفك نفسه، ولا تخرج منه. ينزّله نظام أندرويد، ويعمل على الهواتف التي تدعمه فقط.</li>
 </ul>
 <h2>2. لماذا</h2>
-<p>لتسجيل مصروفاتك ورصيد حسابك. لا نستخدمها لأي غرض آخر.</p>
+<p>لتسجيل دخلك ومصاريفك. لا نستخدمها لأي غرض آخر.</p>
 <h2>3. أين تُحفظ وكيف نحميها</h2>
 <p>حساباتك وحركاتك ونصوص الرسائل على هاتفك فقط، في قاعدة بيانات مشفرة، ولا نستطيع رؤيتها. ويمكنك قفل التطبيق بالبصمة أو برقم سري. ما يصل إلى خوادم Firebase من جوجل مذكور في البند 4 فقط، ويُنقل مشفراً.</p>
 <h2>4. ما الذي يخرج من هاتفك</h2>
@@ -37,7 +37,7 @@ section + section { border-top: 1px solid #8886; margin-top: 3rem; padding-top: 
 <li>تصنيف المحلات، ضمن الميزة نفسها وبالموافقة نفسها: عندما تؤكد شراءً يُرسل رمز يصنعه هاتفك من اسم المحل مع التصنيف الذي اخترته، ويُحسب مرة واحدة برمز عشوائي. وعندما تشتري من محل لا يعرفه التطبيق يسأل المكتبة برمزه ليقترح التصنيف. لا يُرسل اسم المحل كما هو ولا المبلغ ولا التاريخ ولا ما يدل عليك. قد يستطيع من يعرف اسم محل أن يصنع رمزه ويرى تصنيفه، لكنه لا يعرف من اشترى منه.</li>
 <li>الحساب، اختياري (جوجل أو بريد إلكتروني وكلمة مرور): نحفظ بريدك ومعرّف حسابك ومفتاحاً عشوائياً لحماية النسخة. كلمة مرور حساب البريد تعالجها خدمة Firebase من جوجل ولا نستطيع رؤيتها. لا نستلم ملف النسخة ولا كلمة مرورها ولا إجابات سؤاليك السريين؛ السؤالان مكتوبان داخل ملف نسختك فقط.</li>
 <li>النسخة في Google Drive، اختيارية: إذا شغّلتها يحفظ التطبيق نسخة مشفرة على هاتفك أولاً ثم في Drive الخاص بك، مرة في اليوم إذا تغير شيء، ويحتفظ بآخر 3 نسخ. يصل التطبيق إلى الملفات التي أنشأها هو فقط، ولا يرى بقية ملفاتك. لا نستطيع فتح هذه النسخ.</li>
-<li>المشاركة مع الأهل والأصدقاء، اختيارية: يُنشئ التطبيق ملفاً مشفراً منفصلاً في Drive الخاص بك فيه ما اخترته فقط (إجمالي المصروف والوارد، أو تصنيفات تختارها، أو حركاتها: التاريخ والمبلغ والمكان والتصنيف) مع الاسم الذي تكتبه، لآخر 3 أشهر. لا يحتوي على رسائلك أو رصيدك أو أرقام بطاقاتك أو ملاحظاتك. يمكن لأي شخص لديه رابط الملف تنزيله، لكنه لا يُفتح إلا بالدعوة التي ترسلها أنت، ومن تصل إليه الدعوة يستطيع رؤية ما فيه. إيقاف المشاركة يحذف الملف، وما رآه غيرك من قبل قد يبقى على هاتفه.</li>
+<li>المشاركة مع الأهل والأصدقاء، اختيارية: يُنشئ التطبيق ملفاً مشفراً منفصلاً في Drive الخاص بك فيه ما اخترته فقط (إجمالي الدخل والمصاريف، أو تصنيفات تختارها، أو حركاتها: التاريخ والمبلغ والمكان والتصنيف) مع الاسم الذي تكتبه، لآخر 3 أشهر. لا يحتوي على رسائلك أو رصيدك أو أرقام بطاقاتك أو ملاحظاتك. يمكن لأي شخص لديه رابط الملف تنزيله، لكنه لا يُفتح إلا بالدعوة التي ترسلها أنت، ومن تصل إليه الدعوة يستطيع رؤية ما فيه. إيقاف المشاركة يحذف الملف، وما رآه غيرك من قبل قد يبقى على هاتفه.</li>
 <li>عند التعرف على الرسائل الجديدة أو استخدام الحساب تتحقق خدمة Play Integrity من جوجل من أن التطبيق أصلي، وترى جوجل عنوان الإنترنت (IP) لهاتفك مثل أي خدمة على الإنترنت. نستخدم خدمات جوجل (Firebase وGemini وGoogle Drive) لتشغيل هذه المميزات فقط، ويلتزم استخدامنا للمعلومات التي نستلمها من واجهات Google بسياسة بيانات المستخدم لخدمات Google API، ومنها شروط الاستخدام المحدود.</li>
 </ul>
 <h2>5. الأذونات</h2>
@@ -64,13 +64,13 @@ section + section { border-top: 1px solid #8886; margin-top: 3rem; padding-top: 
 <p><strong>In short:</strong> your messages and movements stay on your phone. The app uses the internet for optional things only: recognising new message wordings if you agree, protecting your backup with an account if you make one, keeping it encrypted in your own Google Drive, and sharing what you choose with family or friends.</p>
 <h2>1. What the app reads</h2>
 <ul>
-<li>SMS messages, only if you grant the permission: the app checks messages on your phone to find those from banks, and takes the amount, date, place, last digits of the account or card, and balance. The text of messages from the bank you follow is kept inside the app so you can check it. Messages from people, verification codes and adverts are not kept.</li>
+<li>SMS messages, only if you grant the permission: the app checks messages on your phone to find those from banks, and takes the amount, date, place, last digits of the account or card, and balance. The text of your banks' messages is kept inside the app so you can check it. Messages from people, verification codes and adverts are not kept.</li>
 <li>Bank app notifications, optional and off until you agree: the app reads on your phone the notifications of only the bank apps you choose, and takes the same details from them. Android gives this permission for all notifications, but the app ignores every app you did not choose and does not read its text. Nothing from notifications leaves your phone, even if you agreed to learning new messages.</li>
-<li>What you enter: the account, movements, categories and notes.</li>
+<li>What you enter: movements, categories and notes.</li>
 <li>AI help on the phone, optional; it works on phones that support it and you can turn it off in Settings: Google's Gemini Nano reads a message the app cannot read on your phone itself, and the message does not leave it. Android downloads it, and it works only on phones that support it.</li>
 </ul>
 <h2>2. Why</h2>
-<p>To record your spending and your account balance. We use it for nothing else.</p>
+<p>To record your income and spending. We use it for nothing else.</p>
 <h2>3. Where it is kept and how it is protected</h2>
 <p>Your account, movements and message texts are only on your phone, in an encrypted database, and we cannot see them. You can lock the app with your fingerprint or a PIN. What reaches Google's Firebase servers is only what section 4 lists, and it is encrypted in transit.</p>
 <h2>4. What leaves your phone</h2>
@@ -108,13 +108,13 @@ section + section { border-top: 1px solid #8886; margin-top: 3rem; padding-top: 
 <p><strong>Em resumo:</strong> suas mensagens e movimentações ficam no seu celular. O app usa a internet só para coisas opcionais: reconhecer novos formatos de mensagens, se você concordar, proteger o backup com uma conta, se você criar uma, guardá-lo criptografado no seu próprio Google Drive e compartilhar o que você escolher com família ou amigos.</p>
 <h2>1. O que o app lê</h2>
 <ul>
-<li>Mensagens SMS, só se você der a permissão: o app verifica as mensagens no celular para encontrar as dos bancos e pega valor, data, lugar, últimos dígitos da conta ou do cartão e saldo. O texto das mensagens do banco que você acompanha fica guardado no app para você conferir. Mensagens de pessoas, códigos de verificação e anúncios não são guardados.</li>
+<li>Mensagens SMS, só se você der a permissão: o app verifica as mensagens no celular para encontrar as dos bancos e pega valor, data, lugar, últimos dígitos da conta ou do cartão e saldo. O texto das mensagens dos seus bancos fica guardado no app para você conferir. Mensagens de pessoas, códigos de verificação e anúncios não são guardados.</li>
 <li>Notificações de apps de banco, opcional e desativado até você concordar: o app lê no celular somente as notificações dos apps de banco que você escolher e pega os mesmos dados. O Android dá essa permissão para todas as notificações, mas o app ignora os apps que você não escolheu e não lê o texto deles. Nada das notificações sai do celular, mesmo que você tenha concordado com o aprendizado de novas mensagens.</li>
 <li>O que você digita: a conta, movimentações, categorias e observações.</li>
 <li>Ajuda de IA no celular, opcional; funciona em celulares compatíveis e você pode desativar nas Configurações: o Gemini Nano do Google lê no próprio celular a mensagem que o app não entendeu, e ela não sai dele. Quem baixa é o Android, e só funciona em celulares compatíveis.</li>
 </ul>
 <h2>2. Para quê</h2>
-<p>Para registrar seus gastos e o saldo da conta. Não usamos para mais nada.</p>
+<p>Para registrar suas entradas e seus gastos. Não usamos para mais nada.</p>
 <h2>3. Onde fica e como é protegido</h2>
 <p>Sua conta, movimentações e textos das mensagens ficam só no seu celular, num banco de dados criptografado, e não podemos vê-los. Você pode bloquear o app com impressão digital ou PIN. Aos servidores Firebase do Google chega só o que está no item 4, com transmissão criptografada.</p>
 <h2>4. O que sai do seu celular</h2>
